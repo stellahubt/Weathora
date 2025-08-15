@@ -1,4 +1,4 @@
-# WeatherNet - Decentralized Weather Data Oracle
+# Weathora - Decentralized Weather Data Oracle
 
 A robust, decentralized weather monitoring system built on the Stacks blockchain using Clarity smart contracts. WeatherNet enables a network of bonded weather stations to submit and aggregate temperature, humidity, and atmospheric data with built-in validation and reliability scoring.
 
